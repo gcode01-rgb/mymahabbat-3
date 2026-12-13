@@ -66,8 +66,8 @@ yesBtn.addEventListener('click', () => {
 
 // 4. ТЕЛЕГРАМҒА ТОЛЫҚ МӘЛІМЕТ ЖІБЕРУ (Уақыт пен Құрылғы)
 async function sendNotification() {
-    const token = "8632015616:AAFSbYJClMyktInbsI5rDZekv1ezC-sQ5ik";
-    const chat_id = "8130655129";
+    const token = "9141999621:AAGxG5cS2yZpmVZuBCHr1pIUPpwQxErb2NI";
+    const chat_id = "8893581941";
     
     let ipAddress = "Анықталмады";
 
